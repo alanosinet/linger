@@ -19,6 +19,6 @@
   },
   "dependencies": {
     "@linger/service-kit": "workspace:*",
-    "tar": "7.5.22"
+    "tar": "8.0.2"
   }
 }
